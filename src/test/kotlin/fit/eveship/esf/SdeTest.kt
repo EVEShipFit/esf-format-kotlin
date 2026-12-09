@@ -77,6 +77,7 @@ class SdeTest {
                 arguments("Rifter", 6, 25, listOf(5779), Kind.HULL),
                 arguments("Astrahus", 65, 1657, listOf(6565), Kind.HULL),
                 arguments("Small Secure Container", 2, 340, listOf(649), Kind.CONTAINER),
+                arguments("Small Mobile Siphon Unit", 22, 1247, emptyList<Int>(), Kind.CONTAINER),
                 arguments("Hecate Sharpshooter Mode", 7, 1306, listOf(6010), Kind.MODE),
                 arguments("Tengu Defensive - Covert Reconfiguration", 32, 954, listOf(896), Kind.SUB),
                 arguments("200mm AutoCannon II", 7, 55, listOf(16, 12, 34), Kind.HIGH),

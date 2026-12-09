@@ -15,6 +15,7 @@ public object Sde {
     private const val CATEGORY_CHARGE = 8
     private const val CATEGORY_DRONE = 18
     private const val CATEGORY_IMPLANT = 20
+    private const val CATEGORY_DEPLOYABLE = 22
     private const val CATEGORY_SUBSYSTEM = 32
     private const val CATEGORY_STRUCTURE = 65
     private const val CATEGORY_STRUCTURE_MODULE = 66
@@ -50,7 +51,7 @@ public object Sde {
                 Kind.MODE
             }
 
-            groupId in GROUP_CONTAINERS -> {
+            groupId in GROUP_CONTAINERS || categoryId == CATEGORY_DEPLOYABLE -> {
                 Kind.CONTAINER
             }
 
