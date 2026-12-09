@@ -11,10 +11,11 @@ public enum class Kind {
     HULL,
 
     /**
-     * A container that can carry another fit, like a Small Secure Container.
+     * A container that can carry another fit, like a Small Secure Container or a Mobile Depot.
      *
      * SDE group `Cargo Container` (12), `Secure Cargo Container` (340),
-     * `Audit Log Secure Container` (448) or `Freight Container` (649).
+     * `Audit Log Secure Container` (448) or `Freight Container` (649), or SDE category
+     * `Deployable` (22).
      */
     CONTAINER,
 

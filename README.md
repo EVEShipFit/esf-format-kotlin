@@ -132,7 +132,10 @@ Entry(typeId, location = Esi.location(flag) ?: Location.CARGO, slot = Esi.slot(f
 A flag that is not inside a ship, like `Hangar`, gives null; the example puts
 those items in the cargo hold.
 
-Only a ship, structure or container can be a fit's hull. Check
+Only a ship, structure or container can be a fit's hull. A container is a type in
+the Cargo Container (12), Secure Cargo Container (340), Audit Log Secure
+Container (448) or Freight Container (649) group, or the Deployable category
+(22), like a Mobile Depot. Check
 `catalog.typeById(typeId)?.kind?.canBeHull == true` before you use a type as one.
 
 ## Tests
@@ -140,7 +143,7 @@ Only a ship, structure or container can be a fit's hull. Check
 The test cases live in [esf-format](https://github.com/EVEShipFit/esf-format):
 
 ```
-git clone --branch v1.0 https://github.com/EVEShipFit/esf-format
+git clone --branch v1.3 https://github.com/EVEShipFit/esf-format
 ./gradlew program
 uv run --project esf-format/tools esf-test -- build/program
 ./gradlew ktlintCheck
