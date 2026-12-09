@@ -143,7 +143,7 @@ Container (448) or Freight Container (649) group, or the Deployable category
 The test cases live in [esf-format](https://github.com/EVEShipFit/esf-format):
 
 ```
-git clone --branch v1.0 https://github.com/EVEShipFit/esf-format
+git clone --branch v1.3 https://github.com/EVEShipFit/esf-format
 ./gradlew program
 uv run --project esf-format/tools esf-test -- build/program
 ./gradlew ktlintCheck
